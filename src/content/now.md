@@ -6,34 +6,29 @@ This is my [Now Page]: a brief update on what's currently happening in my life, 
 
 ## Personal
 
-I've officially been in my house for 10 years now. Between that, my wife, and two kids, I have no problem staying busy. It's hard to believe I've been working remotely for 6 years, which allows me to maintain a healthy work-life balance. Watching my kids grow up so quickly has been both wonderful and surreal.
+I've been in my house for 10 years now and working remotely for 6, and the kids are growing up way faster than I'd like. The days are long, but the years are short, and I feel that more every year.
 
-A lot of my time outside of work goes to them, which is exactly how I want it. We spend hours building with Legos, drawing together, and whatever else they're into that week. I also love teaching them about things they're curious about, whether it's how something works, where rain comes from, or why leaves change color in the fall. They ask great questions, and I'm doing my best to keep up.
+Outside of work, it's mostly my wife and kids. With the kids, that means Legos, drawing, and whatever they're obsessed with that week. They ask a ton of questions - how does this work, where does rain come from, why do leaves change color - and I'm doing my best to keep up.
 
-I really enjoy reading, although I don't get to do it as often as I'd like. Right now, I'm working through [Lonesome Dove] by Larry McMurtry, and I'm really enjoying it so far.
+Over the last few months, I've gotten back to lifting after a long break. It's nothing crazy, but I'm showing up, and I feel better for it.
 
-Also, I've been getting back into exercising after a prolonged hiatus. It's been great to prioritize my health and well-being again. Small steps, but I'm feeling better for it.
+What little spare time I have left goes to:
 
-Whatever's left of my spare time is spent:
-
-* Building [Journalistic], a micro-journaling PWA I wrote from scratch to capture daily thoughts and reflections, inspired by the [original Journalistic app] (no shared code).
-* Building [Upshot], a tech news digest that reads a curated list of feeds and uses Claude to keep only the stories worth reading.
-* Managing and updating my [homelab], which is a constant yet rewarding project.
+* [Journalistic], a micro-journaling PWA I built from scratch, inspired by the [original Journalistic app] (no shared code). It's where my daily thoughts end up.
+* [Upshot], a tech news digest. It reads a list of feeds I picked, and Claude weeds out everything I don't need to read, which turns out to be most of it.
+* My [homelab], which always has something to fix, upgrade, or tear down and rebuild for no real reason.
 
 ## Professional
 
-I've been with [Weill Cornell Medicine] since October 2015, now working as a Solutions Engineer. This role allows me to blend technical expertise with creative problem-solving.
+I've been at [Weill Cornell Medicine] since October 2015, and I'm currently a Solutions Engineer. Lately, most of my work has been the unglamorous kind:
 
-Lately, I've been focusing on:
-
-* Contributing to a large SAP-to-Workday migration initiative by documenting existing system integrations and data feeds to support integration planning.
-* Maintaining a mature TLS certificate renewal process across our research systems, now in its fourth year as a largely self-sustaining operational routine.
-* Designing multi-cloud architecture diagrams and a comprehensive service dependency matrix that maps upstream and downstream relationships across all RAC services, giving the team a shared resource for incident impact assessments and strategic planning.
+* Documenting existing system integrations and data feeds for a big SAP-to-Workday migration, so nobody gets surprised halfway through.
+* Keeping our TLS certificate renewal process going across our research systems. Four years in, it mostly runs itself, which was the whole point.
+* Putting together architecture diagrams and a service dependency matrix that shows what depends on what across the services my team supports, so when something breaks, we know what else is about to.
 
   [now page]: https://nownownow.com/about
-  [Lonesome Dove]: https://en.wikipedia.org/wiki/Lonesome_Dove
   [original Journalistic app]: https://journalisticapp.com
-  [homelab]: https://cdn.levine.io/uploads/images/gallery/2025-10/systems-architecture-diagram-dark-2025-10-10.webp
+  [homelab]: /writing/category/homelab/
   [Journalistic]: /projects/journalistic/
   [Upshot]: /projects/upshot/
   [Weill Cornell Medicine]: https://weill.cornell.edu/
