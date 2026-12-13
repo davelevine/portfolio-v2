@@ -413,3 +413,15 @@ records") that the surrounding sentence didn't set up.
 (asides, light self-deprecation, short closing lines, phrases like "the days are long, but the
 years are short") instead of neutral filler. Check that every link is introduced by the
 sentence around it.
+
+## Bump the Now page date whenever its facts change
+
+**Date:** 2026-12-12
+
+**What happened:** after rewriting the Now page, I left `date:` alone because I treated the
+change as wording only. But it also removed the book in progress and changed the exercise
+status, and the page shows that date as "Updated …". Dave noticed only after merging and
+deploying.
+
+**How to apply next time:** any change to what `src/content/now.md` says (not just a typo fix)
+gets `date:` set to the day of the change, in the same commit.
