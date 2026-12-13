@@ -400,3 +400,16 @@ everything onto aliases in about 16 hours over two days in 2021, so the draft co
 **How to apply next time:** before writing timeline or history lines in a post that follows up
 an earlier one, reread the earlier post and reconcile dates and claims with it. If the user's
 recollection differs from what was published, point out the difference instead of picking one.
+
+## Cutting the brag from Dave's copy shouldn't flatten it
+
+**Date:** 2026-12-12
+
+**What happened:** asked to make the About and Now pages sound less like a pitch, I stripped the
+puffery but also the warmth and humor, so the Now page read flat. I also left a link ("decision
+records") that the surrounding sentence didn't set up.
+
+**How to apply next time:** replace sales phrasing with Dave's own voice from his ail: 0 posts
+(asides, light self-deprecation, short closing lines, phrases like "the days are long, but the
+years are short") instead of neutral filler. Check that every link is introduced by the
+sentence around it.

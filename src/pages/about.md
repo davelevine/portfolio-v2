@@ -6,10 +6,8 @@ heading: About
 lede: Husband, father, engineer, minimalist, technical writer, musician, and lifter of weights.
 ---
 
-I'm a Solutions Engineer at Weill Cornell Medicine, and I've worked in IT since 2011. The last several years have been spent where infrastructure, security, and documentation overlap. Most of what I do comes down to one thing: figuring out how a sprawling set of systems actually fits together, then turning that into something a team can act on.
+I'm a Solutions Engineer at Weill Cornell Medicine, and I've been in IT since 2011. These days, most of my work sits somewhere between infrastructure, security, and documentation. A lot of it is figuring out how a bunch of systems actually fit together, writing down *why* things were done the way they were, and putting it somewhere the next person can find it.
 
-In practice, that means mapping the dependencies nobody knew existed, recording *why* a decision was made, and keeping that knowledge in the open so no one has to reverse-engineer it later.
+I do a lot of the same stuff at home. I'd rather self-host something than pay for it, mostly because I like knowing how it works. My [homelab](/writing/category/homelab/) is never really finished, and I document it the same way I would at work, including writing up why I made the choices I did. A few of those [decision records](/decisions/) are public.
 
-None of that clocks out at five. I'd rather build and self-host a tool than rent one, partly to learn how it works, and partly for the quiet satisfaction of running it myself. My [homelab](/writing/category/homelab/) is a perpetual, rewarding work in progress, and I document it the same way I would at work. Some of those [decision records](/decisions/) are public.
-
-Outside of that, I try to keep things simple: own less, read more, play guitar, and lift weights. Most of my time, though, goes to my wife and two kids, which is exactly where I want it.
+Outside of that, I try to keep things simple: own less, read more, play guitar, and lift weights. Most of my time goes to my wife and two kids, and I wouldn't have it any other way.
