@@ -1,5 +1,5 @@
 ---
-date: "2026-11-11T12:00:00Z"
+date: "2026-12-12T12:00:00Z"
 ---
 
 This is my [Now Page]: a brief update on what's currently happening in my life, inspired by [Derek Sivers].
