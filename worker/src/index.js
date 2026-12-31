@@ -1,4 +1,5 @@
-// Contact-form backend for dave.levine.io/api/contact (route owned by homelab-iac).
+// Contact-form backend for dave.levine.io/api/contact and nsf.net/api/contact (routes owned by
+// homelab-iac).
 // Verifies the Turnstile token, validates the fields, and emails the message through
 // Lettermint with the visitor's address as Reply-To, so a reply goes straight to them.
 //
@@ -44,6 +45,7 @@ export default {
     if (message.length < 3) return reply(422, 'Please enter a message.');
     if (message.length > MAX_MESSAGE) return reply(422, `Please keep the message under ${MAX_MESSAGE} characters.`);
 
+    const host = new URL(request.url).hostname;
     const check = await fetch(SITEVERIFY, {
       method: 'POST',
       body: new URLSearchParams({
@@ -55,7 +57,7 @@ export default {
       .then((r) => r.json())
       .catch(() => ({}));
     // The hostname check stops a token solved on another site that uses this sitekey.
-    if (!check.success || check.hostname !== new URL(request.url).hostname) {
+    if (!check.success || check.hostname !== host) {
       return reply(403, 'The spam check failed. Please refresh and try again.');
     }
 
@@ -66,7 +68,7 @@ export default {
         from: env.CONTACT_FROM,
         to: [env.CONTACT_TO],
         reply_to: [email],
-        subject: `Contact form: ${email}`,
+        subject: `Contact form (${host}): ${email}`,
         text: message,
         tag: 'contact-form',
       }),
