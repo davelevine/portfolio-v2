@@ -152,14 +152,14 @@ Once published, the output of the command should be as follows...
 
 ## Using a Custom Domain
 
-Currently, Atomic URL will only work with the above URL. In order to change this, a route will need to be configured in the `Workers` section of the domain on Cloudflare. I'm currently using <https://dl.is> for this.
+Currently, Atomic URL will only work with the above URL. In order to change this, a route will need to be configured in the `Workers` section of the domain on Cloudflare. I used <https://dl.is> for this; these days the demo lives at <https://atomic-url.pages.dev>.
 
 * Open Cloudflare and the `dl.is` domain
 * Navigate to **Workers**
 * Add a route
 * The **Route** should be `dl.is/*` and the **Service** should be `atomic-url` with the **Environment** set to `Production`.
 
-At this point, Atomic URL should now be accessible at <https://dl.is>.
+At this point, Atomic URL should now be accessible at your custom domain.
 
 ## UI Modifications
 
