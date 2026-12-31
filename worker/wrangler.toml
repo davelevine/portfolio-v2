@@ -1,5 +1,6 @@
-# Deployed by .github/workflows/contact-worker.yml. The route (dave.levine.io/api/contact)
-# is owned by homelab-iac's terraform/modules/cloudflare/workers.tf, so none is declared here.
+# Deployed by .github/workflows/contact-worker.yml. The routes (/api/contact on
+# dave.levine.io and nsf.net) are owned by homelab-iac's terraform/modules/cloudflare/workers.tf,
+# so none is declared here.
 name = "portfolio-contact"
 main = "src/index.js"
 compatibility_date = "2026-11-01"

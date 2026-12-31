@@ -48,7 +48,19 @@ test('sends a valid message with the visitor as Reply-To', async () => {
   assert.equal(mail.from, 'site <sender@example.com>');
   assert.deepEqual(mail.to, ['inbox@example.com']);
   assert.deepEqual(mail.reply_to, ['visitor@example.org']);
+  assert.equal(mail.subject, 'Contact form (dave.levine.io): visitor@example.org');
   assert.equal(mail.text, 'Hello there');
+});
+
+test('serves nsf.net, naming it in the subject and refusing tokens from the other site', async () => {
+  const url = 'https://nsf.net/api/contact';
+  let calls = stub({ turnstile: { success: true, hostname: 'nsf.net' } });
+  assert.equal((await post({}, url)).status, 200);
+  assert.equal(JSON.parse(calls[1].init.body).subject, 'Contact form (nsf.net): visitor@example.org');
+
+  calls = stub({ turnstile: { success: true, hostname: 'dave.levine.io' } });
+  assert.equal((await post({}, url)).status, 403);
+  assert.equal(calls.length, 1);
 });
 
 test('honeypot submissions get a fake success and send nothing', async () => {

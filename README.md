@@ -125,11 +125,12 @@ npm test         # contact Worker unit tests
 [`/contact`](./src/pages/contact.astro) posts to `/api/contact`, served by a small
 Cloudflare Worker in [`worker/`](./worker/src/index.js). The Worker checks the
 submission and the Turnstile token, then emails the message with the visitor as
-Reply-To. Nothing is stored. There's no backend under `npm run dev`, so sends only
+Reply-To. Nothing is stored. The same Worker serves the form on
+[nsf.net](https://nsf.net/contact); the subject line names the site. There's no backend under `npm run dev`, so sends only
 work in production.
 
 [`.github/workflows/contact-worker.yml`](./.github/workflows/contact-worker.yml)
-runs the Worker's tests on PRs and deploys it from `main`. The route and the
+runs the Worker's tests on PRs and deploys it from `main`. The routes and the
 Turnstile widget are managed outside this repo, and the Worker's settings
 (`TURNSTILE_SECRET`, `LETTERMINT_TOKEN`, `CONTACT_TO`, `CONTACT_FROM`) are Worker
 secrets.
